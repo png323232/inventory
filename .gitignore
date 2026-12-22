@@ -1,0 +1,28 @@
+# Data from your machines: never upload
+**/raw/*
+!**/raw/README.txt
+**/host_data/
+**/database/
+**/reports/
+*.db
+*.sqlite
+*.xlsx
+*.csv
+~*
+
+# Passwords and keys
+.env
+.env.*
+*.kdbx
+*.pem
+*.key
+
+# Personal writing for the tiny language model
+my_writing.txt
+
+# Python and PyCharm
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/

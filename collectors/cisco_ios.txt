@@ -1,0 +1,17 @@
+Cisco routers and switches (IOS and IOS XE)
+
+1. Connect with PuTTY or SSH as usual. Turn on session logging first
+   (PuTTY: Session > Logging > Printable output).
+2. Paste these commands. They only display information:
+
+terminal length 0
+show version
+show interfaces
+show ip interface
+show ip route
+show access-lists
+show cdp neighbors detail
+
+3. Save the log, including the prompts, as:   raw/<device name>/show.txt
+
+"show running-config" is left out on purpose, because it can contain passwords and keys.
